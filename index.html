@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <!-- Orelhas, Fora da Cabeça -->
+    <div id="orelhas">
+        <div class="orelha">
+            <div class="orelha-detalhe"></div>
+        </div>
+                                    <!-- Transform para Espelhar  -->
+        <div class="orelha" style="transform: scaleX(-1); ">
+            <div class="orelha-detalhe"></div>
+        </div>
+    </div>
+
+    <!-- Cabeça, cujos filhos são Olhos e Nariz -->
+    <div id="cabeca">
+        <div id="olhos">
+            <div class="olho">
+             <div class="pupila">
+                <div class="retina"></div>
+             </div>   
+            </div>
+                                <!-- Transform para Espelhar  -->
+            <div class="olho" style="transform: scaleX(-1);">
+             <div class="pupila " style="transform: scaleX(-1);">
+                <div class="retina"></div>
+             </div>       
+            </div>
+            
+        </div>
+        
+        <div id="nariz"></div>
+    </div>
+    
+    
+</body>
+</html>

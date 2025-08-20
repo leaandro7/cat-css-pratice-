@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Configuração Padrão */
+body {
+    width: 100%;
+    height: 100vh;
+
+    /* Alinhar Cabeça no Centro da Tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#cabeca {
+    width: 500px;
+    height: 500px;
+
+    background-color: black;
+
+    /* Colocando Olhos e Nariz em Coluna */
+    display: flex;
+    flex-direction: column;
+    /* Alinhando eles no centro */
+    justify-content: center;
+    align-items: center;
+
+    /* Bordas feitas no site https://9elements.github.io/fancy-border-radius/#29.15.50.65--.*/
+    border-radius: 51% 49% 48% 52% / 59% 61% 39% 41% ;
+}   
+
+#olhos {
+    /* Display flex para manipular a pupila */
+    display: flex; 
+    justify-content: space-between;
+    
+    width: 300px;
+}
+
+.olho {
+    width: 120px;
+    height: 120px;
+    background-color: #ffffff;
+
+    border: 2px solid white;
+
+    border-radius: 0% 100% 21% 79% / 30% 30% 70% 70%;
+
+    /* Display flex para manipular a pupila (Centralizando no olho)*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pupila {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    border: 2px solid rgb(255, 255, 255);
+    background-color: #000000;
+
+    /* Display flex para manipular a retina (Centralizando no olho)*/
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.retina {
+    width: 32px;
+    height: 32px;
+
+    border-radius:100% 0% 100% 0% / 100% 0% 100% 0% ;
+    background-color: #ffc800;
+
+    /* Rotação em degrees ( graus )  */
+    rotate: 132deg;
+
+    /* Para subir um pouco */
+    margin-bottom: 10px;
+}
+
+#nariz {
+    width: 80px;
+    height: 60px;
+    border-radius: 50% 50% 48% 52% / 31% 27% 73% 69% ;
+    background-color: #F564A9;
+}
+
+#orelhas {
+    /*  */
+    position: absolute;
+    top: 15%;
+
+    /* Colocar orelhas para o fundo (-1 camada) */
+    z-index: -1;
+    
+    width: 550px;
+
+    display: flex;
+    justify-content: space-between;    
+}
+
+.orelha {
+    
+    width: 140px;
+    height: 140px;
+    background-color: rgb(0, 0, 0);
+
+    border-radius: 9% 91% 48% 52% / 59% 38% 62% 41% ;
+
+    /* Alinhando os detalhes da orelha */
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.orelha-detalhe {
+    background-color: rgba(251, 110, 133, 0.887);
+    width: 90px;
+    height: 100px;
+
+    border: 3px solid rgba(229, 147, 161, 0.069);
+
+    border-radius:29% 71% 35% 65% / 29% 50% 50% 71%  ;
+}
